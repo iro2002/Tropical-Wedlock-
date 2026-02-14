@@ -1,0 +1,8 @@
+
+{
+  "name": "Lens & Light - Elite Photographer Portfolio",
+  "description": "A high-end photography portfolio featuring an AI-driven visual consultant, immersive galleries, and professional booking capabilities.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
