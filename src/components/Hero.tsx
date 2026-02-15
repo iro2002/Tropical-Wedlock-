@@ -1,6 +1,6 @@
 import React, { useRef } from "react";
 import { motion, useScroll, useTransform, useReducedMotion } from "framer-motion";
-import hero2Image from "./images/hero2.jpg";
+import hero2Image from "../images/hero2.jpg";
 
 const Hero2 = () => {
   const containerRef = useRef(null);

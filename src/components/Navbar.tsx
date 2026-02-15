@@ -1,6 +1,6 @@
 import React from "react";
 import { motion } from "framer-motion";
-import heroImage from "./images/hero.jpg";
+import heroImage from "../images/hero.jpg";
 
 const BACKGROUND_IMAGE = heroImage; 
 

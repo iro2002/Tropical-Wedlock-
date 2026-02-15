@@ -2,7 +2,7 @@ import React, { useState, useEffect, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 
 // TODO: Ensure this path is correct
-import logoImage from './images/logo.png'; 
+import logoImage from '../images/logo.png'; 
 
 const Header = () => {
   const [isScrolled, setIsScrolled] = useState(false);

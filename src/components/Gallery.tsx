@@ -1,7 +1,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { ArrowUpRight } from "lucide-react"; // Optional icon for visual balance
-import logopng from "./images/logo.png"; 
+import logopng from "../images/logo.png"; 
 
 const HeroGreen = () => {
   // --- ANIMATION VARIANTS ---
